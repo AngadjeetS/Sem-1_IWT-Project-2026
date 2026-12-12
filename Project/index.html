@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BookMySpot - Movie Tickets</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dae7d8;
+            color: #18343A;
+        }
+
+        header {
+            background-color: #16404D;
+            color: #dae7d8;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #dae7d8;
+        }
+
+        .intro {
+            padding: 55px 20px 35px;
+        }
+
+        .intro h1 {
+            color: #16404D;
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        
+        .intro .quote {
+            color: #16404D;
+            text-align: center;
+            font-size: 17px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .intro .quote-author {
+            color: #16404D;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: center;
+            max-width: 850px;
+            margin: 8px auto 0;
+        }
+
+        .movies-section {
+            padding: 15px 7% 65px;
+        }
+
+        .movie-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .movie-card {
+            background-color: white;
+            border: 1px solid #bcceb9;
+            border-radius: 9px;
+            overflow: hidden;
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .movie-info {
+            padding: 17px;
+        }
+
+        .movie-info h3 {
+            color: #16404D;
+            font-size: 19px;
+            margin-bottom: 9px;
+        }
+
+        .movie-info p {
+            color: #68797B;
+            font-size: 14px;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .release-date {
+            color: #16404D;
+            font-weight: bold;
+        }
+
+        .book-button {
+            display: inline-block;
+            margin-top: 9px;
+            padding: 10px 16px;
+            background-color: #16404D;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .book-button:hover {
+            background-color: #245C69;
+        }
+
+        footer {
+            background-color: #16404D;
+            color: #EAF1F0;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">BookMySpot</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="intro">
+        <h1>Find Your Movie. Book Your Spot.</h1>
+
+        <p class="quote">"Watching cinema is experiencing someone's lost reality"</p>
+        <p class="quote-author">— Angadjeet Singh</p>
+    </section>
+
+    <section class="movies-section" id="movies">
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="Source/avengers_doomsday_poster_portrait.jpg" alt="Avengers Doomsday movie poster">
+                <div class="movie-info">
+                    <h3>Avengers: Doomsday</h3>
+                    <p>Action | Adventure | Sci-Fi</p>
+                    <p class="release-date">Release: 17 December 2026</p>
+                    <a class="book-button" href="booking_doomsday.html">Book Tickets</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="Source/dune_part-3_poster_portrait.jpg" alt="Dune Part Three movie poster">
+                <div class="movie-info">
+                    <h3>Dune: Part Three</h3>
+                    <p>Sci-Fi | Adventure | Drama</p>
+                    <p class="release-date">Release: 18 December 2026</p>
+                    <a class="book-button" href="booking_dune3.html">Book Tickets</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="Source/king_poster_portrait.jpg" alt="King movie poster">
+                <div class="movie-info">
+                    <h3>King</h3>
+                    <p>Action | Thriller</p>
+                    <p class="release-date">Release: 24 December 2026</p>
+                    <a class="book-button" href="booking_king.html">Book Tickets</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="Source/jumanji_open_world_poster_portrait.jpg" alt="Jumanji Open World movie poster">
+                <div class="movie-info">
+                    <h3>Jumanji: Open World</h3>
+                    <p>Adventure | Comedy | Fantasy</p>
+                    <p class="release-date">Release: 25 December 2026</p>
+                    <a class="book-button" href="booking_jumanji.html">Book Tickets</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>BookMySpot &copy; 2026 | Your movie, your spot.</p>
+    </footer>
+
+</body>
+</html>
