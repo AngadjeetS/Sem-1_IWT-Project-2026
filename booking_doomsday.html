@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Tickets - BookMySpot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dae7d8;
+            color: #18343A;
+        }
+
+        header {
+            background-color: #16404D;
+            color: #dae7d8;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #C9E1DF;
+        }
+
+        .booking {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 45px 20px 65px;
+        }
+
+        .booking h1 {
+            color: #16404D;
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .poster-box {
+            border: 1px solid #a0b6b0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(22, 64, 77, 0.07);
+        }
+
+        .poster-box img {
+            width: 100%;
+            display: block;
+        }
+
+        .ticket-form {
+            margin-top: 30px;
+            padding: 25px;
+            border: 1px solid #bfceca;
+            border-radius: 9px;
+        }
+
+        .ticket-form h2 {
+            color: #16404D;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .ticket-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .ticket-row label {
+            font-size: 16px;
+        }
+
+        .ticket-row input {
+            width: 80px;
+            padding: 8px;
+            border: 1px solid #16404D;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .book-button {
+            margin-top: 10px;
+            padding: 10px 16px;
+            background-color: #16404D;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .book-button:hover {
+            background-color: #245C69;
+        }
+
+        footer {
+            background-color: #16404D;
+            color: #EAF1F0;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">BookMySpot</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="booking">
+        <h1>Avengers: Doomsday</h1>
+
+        <div class="poster-box">
+            <img src="Source/avengers_doomsday_poster_landscape.jpg" alt="Avengers Doomsday landscape poster">
+        </div>
+
+        <form class="ticket-form">
+            <h2>Choose your tickets</h2>
+
+            <div class="ticket-row">
+                <label for="standard">Standard (Rs 100)</label>
+                <input type="number" id="standard" min="0" value="0">
+            </div>
+
+            <div class="ticket-row">
+                <label for="premium">Premium (Rs 200)</label>
+                <input type="number" id="premium" min="0" value="0">
+            </div>
+
+            <div class="ticket-row">
+                <label for="deluxe">Deluxe (Rs 400)</label>
+                <input type="number" id="deluxe" min="0" value="0">
+            </div>
+
+            <button class="book-button" type="submit">Book Tickets</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>BookMySpot &copy; 2026 | Your movie, your spot.</p>
+    </footer>
+
+</body>
+</html>
